@@ -191,6 +191,7 @@ Centralized inboxes, guest support ticketing, digital guidebooks, and instant co
 - **[Zammad](https://github.com/zammad/zammad)** — Open-source ticketing system for managing guest inquiries, maintenance escalations, and cleaner tickets.
 - **[Matrix Synapse](https://github.com/element-hq/synapse)** — Decentralized messaging server for secure staff and operations communications.
 - **[Shlink](https://github.com/shlinkio/shlink)** — Self-hosted URL shortener for sending branded, trackable links in SMS guest arrival messages.
+- **[Wi-Fi QR Code for Airbnb Guests](https://z-ax.com/wifiqr/wifi-qr-code-generator-for-airbnb/)** (free, no signup): browser tool that turns the network name and password into a printable A4/A5 guest card; guests scan it with the phone camera to join, nothing leaves the browser.
 
 ### 🔐 Identity, Access & Smart Lock / IoT Automation
 Keyless entry, climate control, energy management, and enterprise security:
